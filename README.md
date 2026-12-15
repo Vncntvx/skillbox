@@ -27,6 +27,9 @@ skillbox/
     │   └── scripts/validate.py
     ├── find-docs/             # 检索库和框架的最新文档
     │   └── SKILL.md
+    ├── code-doc-humanizer/    # 改写技术文档和代码注释
+    │   ├── SKILL.md
+    │   └── references/        # 按需加载的详细模式与示例
     └── <skill-name>/
         ├── SKILL.md           # 必需：frontmatter 与指令
         ├── scripts/           # 可选：可执行代码
