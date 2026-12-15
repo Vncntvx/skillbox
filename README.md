@@ -30,6 +30,9 @@ skillbox/
     ├── code-doc-humanizer/    # 改写技术文档和代码注释
     │   ├── SKILL.md
     │   └── references/        # 按需加载的详细模式与示例
+    ├── humanizer/             # 改写英文散文，去除 AI 写作腔调
+    │   ├── SKILL.md
+    │   └── references/        # 26 条模式与示例
     ├── grilling/              # 用户显式触发，用提问轮次打磨方案并沉淀术语/ADR
     │   ├── SKILL.md
     │   └── references/        # 词汇表与 ADR 格式
