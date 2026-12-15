@@ -29,6 +29,7 @@ skillbox/
     │   └── SKILL.md
     ├── code-doc-humanizer/    # 改写技术文档和代码注释
     │   ├── SKILL.md
+    │   ├── evals/             # 行为评估用例
     │   └── references/        # 按需加载的详细模式与示例
     ├── humanizer/             # 改写英文散文，去除 AI 写作腔调
     │   ├── SKILL.md
