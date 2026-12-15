@@ -16,6 +16,12 @@ skillbox/
 │       ├── AGENTS.example.md
 │       └── README.md
 └── skills/
+    ├── academic-figure/       # 生成、审查和导出学术图件
+    │   ├── SKILL.md
+    │   ├── LICENSE            # Apache-2.0
+    │   ├── references/
+    │   ├── scripts/
+    │   └── tests/
     ├── skill-check/           # 校验 skill 是否符合规范
     │   ├── SKILL.md
     │   └── scripts/validate.py

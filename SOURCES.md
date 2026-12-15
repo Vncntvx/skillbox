@@ -9,8 +9,11 @@
 | Skill | 作者 | 上游仓库 | 上游路径 | 许可证 | 收录版本 | 本地改动 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [`find-docs`](skills/find-docs/SKILL.md) | Upstash | [upstash/context7](https://github.com/upstash/context7) | [`skills/find-docs`](https://github.com/upstash/context7/tree/master/skills/find-docs) | [MIT](https://github.com/upstash/context7/blob/master/LICENSE) | [`9ff8295`](https://github.com/upstash/context7/commit/9ff8295b8bb4a2be626396ad502943d98c291dad)（2026-12-15） | 无，与上游一致 |
+| [`academic-figure`](skills/academic-figure/SKILL.md) | Yuan1z0825 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | [`skills/nature-figure`](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-figure) | [Apache-2.0](https://github.com/Yuan1z0825/nature-skills/blob/main/LICENSE) | [`0f3ef4c`](https://github.com/Yuan1z0825/nature-skills/commit/0f3ef4c81e813a12114347567689365f09b8bd7a)（2026-12-15，上游 HEAD） | 大量修改：更名，后端限定为 Python，重组路由、QA 和参考文档，调整测试与评估；所需 shared 参考已内置；删除与 SKILL.md 重复的中英文 README |
 
 二次修改的 skill 需在「本地改动」列注明改动范围；没有改动的 skill 应保持与上游文件一致。
+
+`academic-figure` 的 `references/shared/` 存放原仓库 `nature-shared` 中该 skill 引用的文档；集成时已同步调整路径。
 
 ## 检查更新
 
@@ -33,6 +36,8 @@
    ```
 
 3. 有更新时先查看上游差异，再将改动合入本地，并更新「收录版本」和「本地改动」两列。
+
+多文件 skill 需要对比整个上游目录，而不是只对比 `SKILL.md`。
 
 ## 新增第三方 skill
 
