@@ -37,6 +37,10 @@ skillbox/
     ├── grilling/              # 用户显式触发，用提问轮次打磨方案并沉淀术语/ADR
     │   ├── SKILL.md
     │   └── references/        # 词汇表与 ADR 格式
+    ├── python-tooling/        # Python 环境、依赖、lint、格式化与类型检查
+    │   ├── SKILL.md           # 按任务和项目配置选择工具
+    │   ├── LICENSE            # MIT
+    │   └── references/        # uv、Ruff 和 ty 的操作指南
     └── <skill-name>/
         ├── SKILL.md           # 必需：frontmatter 与指令
         ├── scripts/           # 可选：可执行代码
